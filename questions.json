@@ -1,0 +1,208 @@
+{
+  "heading": "G9_How To Use Adjectives vs Adverbs",
+  "topics": [
+    {
+      "heading": "How To Use Adjectives vs Adverbs",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Fill in the blank:<br> \"The detective examined the evidence ___ before drawing any conclusions.\""
+    ],
+    "options": [
+      { "text": "careful" },
+      { "text": "carefully" },
+      { "text": "with care" },
+      { "text": "more careful" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which sentence is grammatically correct?"
+    ],
+    "options": [
+      { "text": "The coffee tastes bitterly in the morning." },
+      { "text": "The coffee tastes bitter in the morning." },
+      { "text": "The coffee bitter tastes in the morning." },
+      { "text": "The coffee tastes very bitterly in the morning." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which sentence correctly positions the frequency adverb?"
+    ],
+    "options": [
+      { "text": "The team never has won the championship trophy." },
+      { "text": "The team has never won the championship trophy." },
+      { "text": "Never the team has won the championship trophy." },
+      { "text": "The team has won never the championship trophy." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Fill in the blank:<br> \"The package weighs ___.\""
+    ],
+    "options": [
+      { "text": "rather heavy" },
+      { "text": "very much" },
+      { "text": "approximately three kilograms" },
+      { "text": "lightly" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Which sentence misuses an adjective or adverb?"
+    ],
+    "options": [
+      { "text": "The perfume smells wonderfully throughout the room." },
+      { "text": "The perfume smells wonderful throughout the room." },
+      { "text": "The perfume spreads wonderfully throughout the room." },
+      { "text": "The fragrance is wonderfully pleasant." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "CChoose the grammatically correct option:<br> <b>\"The students ___ arrive late to class.\"</b>"
+    ],
+    "options": [
+      { "text": "sometimes" },
+      { "text": "have sometimes" },
+      { "text": "sometimes have" },
+      { "text": "are sometimes" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which of the options completes the sentence correctly:<br> \"The homemade pizza looked ___ when it came out of the oven.\""
+    ],
+    "options": [
+      { "text": "deliciously" },
+      { "text": "with delicious aroma" },
+      { "text": "very delicious" },
+      { "text": "deliciously warm" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which sentence correctly uses frequency adverb placement?"
+    ],
+    "options": [
+      { "text": "The athlete usually trains five hours a day." },
+      { "text": "The athlete trains usually five hours a day." },
+      { "text": "Usually the athlete trains five hours a day." },
+      { "text": "The athlete trains five hours usually a day." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Fill in the blank:<br> \"The old chair feels ___ even though it's over fifty years old.\""
+    ],
+    "options": [
+      { "text": "extremely comfortably" },
+      { "text": "extremely comfortable" },
+      { "text": "very comfortably" },
+      { "text": "comfortably" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which sentence contains an error in adjective/adverb usage?"
+    ],
+    "options": [
+      { "text": "The mechanic fixed the car very skillfully yesterday." },
+      { "text": "The car runs smooth since the repairs." },
+      { "text": "The engine sounds healthy now." },
+      { "text": "The repairs were done expertly and carefully." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the following sentence using the correct option:<br> After reviewing all the evidence, the judge delivered an __________ verdict, leaving no room for doubt or further appeal."
+    ],
+    "options": [
+      { "text": "Inclement" },
+      { "text": "Unequivocal" },
+      { "text": "Irrevocable" },
+      { "text": "Bricks shy of a load" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What does the word \"Irrevocable\" most nearly mean?"
+    ],
+    "options": [
+      { "text": "Impossible to understand clearly" },
+      { "text": "Unable to be changed or reversed" },
+      { "text": "Extremely harsh or stormy" },
+      { "text": "Slightly foolish or irrational" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Complete the following sentence using the correct option:<br> After being tricked in his first business deal, Aaron refused to trust new partners, believing that __________."
+    ],
+    "options": [
+      { "text": "Unequivocal" },
+      { "text": "Inclement" },
+      { "text": "Once bitten shy twice" },
+      { "text": "Irrevocable" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Complete the sentence using the correct option:<br> The hiking expedition was postponed due to __________ weather conditions that made travel unsafe."
+    ],
+    "options": [
+      { "text": "Unequivocal" },
+      { "text": "Irrevocable" },
+      { "text": "Inclement" },
+      { "text": "Bricks shy of a load" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "What does the idiom \"Bricks shy of a load\" mean?"
+    ],
+    "options": [
+      { "text": "Someone who is cautious because of past mistakes" },
+      { "text": "Someone who is slightly foolish or not thinking logically" },
+      { "text": "A situation that cannot be undone" },
+      { "text": "A statement that is completely clear" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}
